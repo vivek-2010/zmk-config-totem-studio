@@ -210,26 +210,27 @@
             // Left hand: home row mods (transparent for hold layer)
 
             bindings = <
-       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
-       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
-         &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GUI     &none &none      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &kp BSPC
-                                       &kp SPACE        &kp RET &none &none &none       &none &hyper
-          >;
+                  &mkp MCLK     &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none    &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
+                  &kp LGUI      &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none    &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
+&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LSHFT       &kp LEFT_GUI    &none            &none    &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &kp BSPC  &kp SPACE
+                                                &kp RET         &none            &none    &none            &none           &hyper
+            >;
         };
+
         //nav_layer {
         //    display-name = "NAV";
-//
-            // Right hand: vim arrows (HJKL), clipboard, nav
-            // Left hand: home row mods (transparent for hold layer)
-//
-     //       bindings = <
-//       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
-//       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
-//&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GU      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL &none &kp RET
- //                                        &kp BSPC         &kp DEL         &hyper &none &none &none
- //           >;
- //       };
-//
+        //
+        // Right hand: vim arrows (HJKL), clipboard, nav
+        // Left hand: home row mods (transparent for hold layer)
+        //
+        //       bindings = <
+        //       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
+        //       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
+        //&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GU      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL &none &kp RET
+        //                                        &kp BSPC         &kp DEL         &hyper &none &none &none
+        //           >;
+        //       };
+        //
         // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
         num_layer {
@@ -239,10 +240,10 @@
             // Right hand: home row mods
 
             bindings = <
-           &kp LBKT  &kp N7  &kp N8  &kp N9     &kp RBKT     &none  &none      &none      &none     &none
-           &kp SEMI  &kp N4  &kp N5  &kp N6     &kp EQUAL    &none  &kp RSHFT  &kp RCTRL  &kp RALT  &kp RGUI
-&kp GRAVE  &kp N1    &kp N2  &kp N3  &kp BSLH   &none        &none  &none      &none      &none     &mt LCTRL ESC  &kp DOT
-                             &kp N0  &kp MINUS  &none        &none  &none      &hyper
+       &none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACE
+       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp UNDER       &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL
+&none  &none             &none         &none           &none         &kp RET             &kp GRAVE       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH    &kp DOT
+                                       &kp N0          &kp MINUS     &none               &kp BACKSPACE   &kp SLASH     &kp N0
             >;
         };
 
