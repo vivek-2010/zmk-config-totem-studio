@@ -60,23 +60,23 @@ layers:
   - DOWN
   - RIGHT
   - CAPS
-  - ''
   - LEFT CONTROL
   - LEFT ALT
   - LSHFT
   - LEFT GUI
   - ''
+  - ''
   - ← Scroll
   - ↓ Scroll
   - ↑ Scroll
   - → Scroll
-  - {t: Esc, h: Ctrl}
-  - ''
-  - ''
-  - ''
+  - BSPC
+  - SPACE
   - RET
-  - {t: BSPC, type: held}
-  - DEL
+  - ''
+  - ''
+  - {type: held}
+  - ''
   - Hyper
   NUM:
   - LBKT
