@@ -173,10 +173,10 @@ layers:
   - F6
   - SLCK
   - ''
-  - RSHFT
-  - RCTRL
+  - RIGHT GUI
+  - RIGHT SHIFT
   - RALT
-  - RGUI
+  - RIGHT CONTROL
   - F10
   - F1
   - F2
@@ -194,45 +194,6 @@ layers:
   - {type: held}
   - ''
   - ''
-  - Hyper
-  MOUSE:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
-  - ''
-  - ← Move
-  - ↓ Move
-  - ↑ Move
-  - → Move
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ← Scroll
-  - ↓ Scroll
-  - ↑ Scroll
-  - → Scroll
-  - ''
-  - {t: Esc, h: Ctrl}
-  - ''
-  - ''
-  - ''
-  - M Click
-  - L Click
-  - R Click
   - Hyper
 combos:
 - p: [13, 16]
