@@ -118,24 +118,24 @@ layers:
   - '0'
   - ''
   MEDIA:
+  - Sft+PREVIOUS
+  - BRIGHTNESS DEC
+  - VOLUME UP
+  - BRIGHTNESS INC
+  - NEXT
   - ''
   - ''
   - ''
   - ''
   - ''
   - ''
+  - MUTE
+  - VOLUME DOWN
+  - PLAY PAUSE
   - ''
   - ''
   - ''
   - ''
-  - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
-  - ''
-  - PREV
-  - VOL DN
-  - VOL UP
   - NEXT
   - ''
   - ''
@@ -148,7 +148,7 @@ layers:
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
   - BT CLR
-  - {t: Esc, h: Ctrl}
+  - BT CLR ALL
   - ''
   - ''
   - {type: held}
