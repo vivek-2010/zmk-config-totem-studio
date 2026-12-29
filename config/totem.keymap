@@ -189,16 +189,15 @@
             //bindings = <
             //&kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD        &kp P           &kp Y        &kp F         &kp G            &kp C              &kp R       &kp L
             //&mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E  &mt LEFT_GUI U  &kp I        &kp D         &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
-
             // &kp ESCAPE &kp SEMICOLON       &kp Q       &kp J             &kp K           &kp X        &kp B         &kp M            &kp W              &kp V       &kp Z                &kp ENTER
             //                                &lt 2 BACKSPACE   &lt 4 SPACE     &lt 3 RET    &lt 5 DELETE  &lt 1 TAB        &kp ESCAPE
             //>;
 
             bindings = <
-            &kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD        &kp P           &kp Y        &kp F         &kp G            &kp C              &kp R       &kp L
-            &mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E  &mt LEFT_GUI U  &kp I        &kp D         &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
-&kp SEMICOLON       &kp Q       &kp J             &kp K           &kp X        &kp B         &kp M            &kp W              &kp V       &kp Z
-                                           &none &lt 2 BACKSPACE   &lt 4 SPACE     &lt 3 RET    &lt 5 DELETE  &lt 1 TAB        &kp ESCAPE &none
+               &kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD        &kp P           &kp Y           &kp F      &kp G            &kp C              &kp R       &kp L
+               &mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E  &mt LEFT_GUI U  &kp I           &kp D      &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
+&kp SEMICOLON  &kp Q               &kp J       &kp K             &kp X           &kp B           &kp M      &kp W            &kp V              &kp Z       &none                &lt 2 BACKSPACE
+                                               &lt 4 SPACE       &lt 3 RET       &lt 5 DELETE    &lt 1 TAB  &kp ESCAPE       &none
             >;
         };
 
@@ -211,10 +210,10 @@
             // Left hand: home row mods (transparent for hold layer)
 
             bindings = <
-       &none     &none     &mmv MOVE_UP  &none      &none      &kp LG(LS(Z))  &kp LG(V)  &kp UP_ARROW  &kp LG(X)  &kp LG(Z)
-       &kp LGUI  &kp LALT  &kp LCTRL     &kp LSHFT  &none      &kp LEFT       &kp LEFT   &kp DOWN      &kp RIGHT  &kp CAPS
-&none  &none     &none     &none         &none      &kp INS    &kp HOME       &kp PG_DN  &kp PG_UP     &kp END    &mt LCTRL ESC  &none
-                           &none         &none      &kp RET    &kp BSPC       &kp DEL    &hyper
+       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
+       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
+&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GUI     &none      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL ESC  &none
+                                         &none           &none            &kp RET    &kp BSPC         &kp DEL         &hyper
             >;
         };
 
