@@ -241,7 +241,7 @@
        &none             &none         &none           &kp LS(COMMA)  &kp LS(PERIOD)          &kp LS(LEFT_BRACE)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp LS(RIGHT_BRACE)
        &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI   &kp LS(SINGLE_QUOTE)    &kp LS(MINUS)       &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)   &kp LS(EQUAL)
 &none  &none             &none         &none           &kp RET        &kp LS(GRAVE)           &kp LS(NUMBER_1)    &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(BACKSLASH)  &none                &kp DOT
-                                       &kp N0          &kp MINUS      &kp BACKSPACE           &kp LS(SLASH)       &kp N0            &none
+                                       &kp N0          &kp MINUS      &kp BACKSPACE           &kp LS(SLASH)       &kp LS(N0)        &none
             >;
         };
 
