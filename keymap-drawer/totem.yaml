@@ -79,44 +79,44 @@ layers:
   - ''
   - Hyper
   NUM:
-  - LBKT
+  - ''
+  - ''
+  - ''
+  - COMMA
+  - PERIOD
+  - LEFT BRACE
   - '7'
   - '8'
   - '9'
-  - RBKT
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - SEMI
+  - RIGHT BRACE
+  - LEFT CONTROL
+  - LEFT ALT
+  - LEFT SHIFT
+  - LEFT GUI
+  - SINGLE QUOTE
+  - UNDER
   - '4'
   - '5'
   - '6'
   - EQUAL
   - ''
-  - RSHFT
-  - RCTRL
-  - RALT
-  - RGUI
+  - ''
+  - ''
+  - ''
+  - ''
+  - RET
   - GRAVE
   - '1'
   - '2'
   - '3'
-  - BSLH
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: Esc, h: Ctrl}
+  - BACKSLASH
   - {t: DOT, type: held}
   - '0'
   - MINUS
   - ''
-  - ''
-  - ''
-  - Hyper
+  - BACKSPACE
+  - SLASH
+  - '0'
   MEDIA:
   - ''
   - ''
