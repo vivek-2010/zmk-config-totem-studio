@@ -1,44 +1,44 @@
 layout: {zmk_keyboard: totem}
 layers:
   BASE:
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LSHFT}
-  - G
-  - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: RALT}
-  - {t: SQT, h: RGUI}
-  - Z
-  - X
-  - C
-  - V
-  - B
-  - N
-  - M
+  - SINGLE QUOTE
   - COMMA
-  - DOT
-  - FSLH
-  - {t: Esc, h: Ctrl}
-  - {t: ESC, h: MEDIA}
-  - {t: SPACE, h: NAV}
-  - {t: TAB, h: MOUSE}
+  - PERIOD
+  - P
+  - Y
+  - F
+  - G
+  - C
+  - R
+  - L
+  - {t: A, h: LEFT CONTROL}
+  - {t: O, h: LALT}
+  - {t: E, h: LEFT SHIFT}
+  - {t: U, h: LEFT GUI}
+  - I
+  - D
+  - {t: H, h: RIGHT GUI}
+  - {t: T, h: RIGHT SHIFT}
+  - {t: N, h: RALT}
+  - {t: S, h: RIGHT CONTROL}
+  - ''
+  - SEMICOLON
+  - Q
+  - J
+  - K
+  - X
+  - B
+  - M
+  - W
+  - V
+  - Z
+  - ''
+  - {t: BACKSPACE, h: NAV}
+  - {t: SPACE, h: MOUSE}
   - {t: RET, h: SYM}
-  - {t: BSPC, h: NUM}
-  - {t: DEL, h: FUN}
-  - Hyper
+  - {t: DELETE, h: NUM}
+  - {t: TAB, h: FUN}
+  - ESCAPE
   NAV:
   - ''
   - ''
@@ -149,7 +149,7 @@ layers:
   - {t: BT, h: '3'}
   - BT CLR
   - {t: Esc, h: Ctrl}
-  - {type: held}
+  - ''
   - ''
   - ''
   - STOP
