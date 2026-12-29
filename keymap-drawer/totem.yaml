@@ -45,10 +45,10 @@ layers:
   - ↑ Move
   - L Click
   - ''
-  - '&msc MOVE_X(10)'
+  - '&msc MOVE_X(20)'
   - PAGE DOWN
   - UP ARROW
-  - '&msc MOVE_Y(10)'
+  - '&msc MOVE_Y(20)'
   - END
   - LGUI
   - ← Move
