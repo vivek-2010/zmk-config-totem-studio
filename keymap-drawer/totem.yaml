@@ -103,20 +103,20 @@ layers:
   - ''
   - ''
   - ''
-  - ''
   - RET
   - GRAVE
   - '1'
   - '2'
   - '3'
   - BACKSLASH
+  - ''
   - {t: DOT, type: held}
   - '0'
   - MINUS
-  - ''
   - BACKSPACE
   - SLASH
   - '0'
+  - ''
   MEDIA:
   - ''
   - ''
