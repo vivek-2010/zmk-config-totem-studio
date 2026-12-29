@@ -115,7 +115,7 @@ layers:
   - MINUS
   - BACKSPACE
   - Sft+SLASH
-  - '0'
+  - Sft+0
   - ''
   MEDIA:
   - Sft+PREVIOUS
