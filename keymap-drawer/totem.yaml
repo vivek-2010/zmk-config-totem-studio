@@ -21,7 +21,6 @@ layers:
   - {t: T, h: RIGHT SHIFT}
   - {t: N, h: RALT}
   - {t: S, h: RIGHT CONTROL}
-  - ESCAPE
   - SEMICOLON
   - Q
   - J
@@ -32,13 +31,14 @@ layers:
   - W
   - V
   - Z
-  - ENTER
+  - ''
   - {t: BACKSPACE, h: NUM}
   - {t: SPACE, h: SYM}
   - {t: RET, h: MEDIA}
   - {t: DELETE, h: FUN}
   - {t: TAB, h: NAV}
   - ESCAPE
+  - ''
   NAV:
   - ''
   - ''
@@ -75,8 +75,8 @@ layers:
   - ''
   - ''
   - RET
-  - BSPC
-  - {t: DEL, type: held}
+  - {t: BSPC, type: held}
+  - DEL
   - Hyper
   NUM:
   - LBKT
@@ -110,8 +110,8 @@ layers:
   - ''
   - ''
   - {t: Esc, h: Ctrl}
-  - DOT
-  - {t: '0', type: held}
+  - {t: DOT, type: held}
+  - '0'
   - MINUS
   - ''
   - ''
@@ -151,8 +151,8 @@ layers:
   - {t: Esc, h: Ctrl}
   - ''
   - ''
-  - ''
-  - {t: STOP, type: held}
+  - {type: held}
+  - STOP
   - PP
   - MUTE
   - Hyper
@@ -189,8 +189,8 @@ layers:
   - ''
   - {t: Esc, h: Ctrl}
   - LPAR
-  - RPAR
-  - {t: UNDER, type: held}
+  - {t: RPAR, type: held}
+  - UNDER
   - ''
   - ''
   - ''
@@ -230,8 +230,8 @@ layers:
   - APP
   - SPACE
   - TAB
-  - ''
   - {type: held}
+  - ''
   - ''
   - Hyper
   MOUSE:
