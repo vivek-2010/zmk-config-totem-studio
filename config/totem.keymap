@@ -197,11 +197,9 @@
                &kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD        &kp P           &kp Y           &kp F      &kp G            &kp C              &kp R       &kp L
                &mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E  &mt LEFT_GUI U  &kp I           &kp D      &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
 &kp SEMICOLON  &kp Q               &kp J       &kp K             &kp X           &kp B           &kp M      &kp W            &kp V              &kp Z       &none                &lt 2 BACKSPACE
-                                               &lt 4 SPACE       &lt 3 RET       &lt 5 DELETE    &lt 1 TAB  &kp ESCAPE       &none
+                                               &lt 3 SPACE       &lt 4 RET       &lt 5 DELETE    &lt 1 TAB  &kp ESCAPE       &none
             >;
         };
-
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
         nav_layer {
             display-name = "NAV";
@@ -217,43 +215,35 @@
             >;
         };
 
-        //nav_layer {
-        //    display-name = "NAV";
-        //
-        // Right hand: vim arrows (HJKL), clipboard, nav
-        // Left hand: home row mods (transparent for hold layer)
-        //
-        //       bindings = <
-        //       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
-        //       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
-        //&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GU      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL &none &kp RET
-        //                                        &kp BSPC         &kp DEL         &hyper &none &none &none
-        //           >;
-        //       };
-        //
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-
         num_layer {
             display-name = "NUM";
 
             // Left hand: number pad style
             // Right hand: home row mods
-
             //bindings = <
-       //&none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACE
-       //&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp UNDER       &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL
-//&none  &none             &none         &none           &none         &kp RET             &kp GRAVE       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH    &kp DOT
-  //                                     &kp N0          &kp MINUS     &none               &kp BACKSPACE   &kp SLASH     &kp N0
-    //        >;
+            //&none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACE
+            //&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp UNDER       &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL
+            //&none  &none             &none         &none           &none         &kp RET             &kp GRAVE       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH    &kp DOT
+            //                                     &kp N0          &kp MINUS     &none               &kp BACKSPACE   &kp SLASH     &kp N0
+            //        >;
+
             bindings = <
-       &none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACE
-       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp UNDER       &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL
-&none  &none             &none        &none         &kp RET             &kp GRAVE       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH &none
-                                &kp DOT       &kp N0          &kp MINUS             &kp BACKSPACE   &kp SLASH     &kp N0 &none
+       &none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9         &kp RIGHT_BRACE
+       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp MINUS       &kp NUMBER_4  &kp N5        &kp NUMBER_6   &kp EQUAL
+&none  &none             &none         &none           &kp RET       &kp GRAVE           &kp NUMBER_1    &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH  &none            &kp DOT
+                                       &kp N0          &kp MINUS     &kp BACKSPACE       &kp SLASH       &kp N0        &none
             >;
         };
 
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+        sym_layer {
+            display-name = "NUM";
+            bindings = <
+       &none             &none         &none           &kp LS(COMMA)  &kp LS(PERIOD)          &kp LS(LEFT_BRACE)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp LS(RIGHT_BRACE)
+       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI   &kp LS(SINGLE_QUOTE)    &kp LS(MINUS)       &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)   &kp LS(EQUAL)
+&none  &none             &none         &none           &kp RET        &kp LS(GRAVE)           &kp LS(NUMBER_1)    &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(BACKSLASH)  &none                &kp DOT
+                                       &kp N0          &kp MINUS      &kp BACKSPACE           &kp LS(SLASH)       &kp N0            &none
+            >;
+        };
 
         media_layer {
             display-name = "MEDIA";
@@ -269,24 +259,6 @@
             >;
         };
 
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-
-        sym_layer {
-            display-name = "SYM";
-
-            // Left hand: symbols
-            // Right hand: home row mods
-
-            bindings = <
-           &kp LBRC   &kp AMPS  &kp ASTRK  &kp LPAR   &kp RBRC    &none  &none      &none      &none     &none
-           &kp COLON  &kp DLLR  &kp PRCNT  &kp CARET  &kp PLUS    &none  &kp RSHFT  &kp RCTRL  &kp RALT  &kp RGUI
-&kp TILDE  &kp EXCL   &kp AT    &kp HASH   &kp PIPE   &none       &none  &none      &none      &none     &mt LCTRL ESC  &kp LPAR
-                                &kp RPAR   &kp UNDER  &none       &none  &none      &hyper
-            >;
-        };
-
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-
         fun_layer {
             display-name = "FUN";
 
@@ -300,8 +272,6 @@
                           &kp SPACE  &kp TAB          &none        &none  &none      &hyper
             >;
         };
-
-        // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
         mouse_layer {
             display-name = "MOUSE";
