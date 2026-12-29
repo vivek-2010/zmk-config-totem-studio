@@ -40,20 +40,20 @@ layers:
   - ESCAPE
   - ''
   NAV:
-  - ''
-  - ''
+  - M Click
+  - '&mkp MB2'
   - ↑ Move
+  - L Click
   - ''
-  - ''
-  - Gui+Sft+Z
-  - Gui+V
+  - '&msc MOVE_X(10)'
+  - PAGE DOWN
   - UP ARROW
-  - Gui+X
-  - Gui+Z
+  - '&msc MOVE_Y(10)'
+  - END
   - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
+  - ← Move
+  - ↓ Move
+  - → Move
   - ''
   - LEFT
   - LEFT
@@ -61,15 +61,15 @@ layers:
   - RIGHT
   - CAPS
   - ''
+  - LEFT CONTROL
+  - LEFT ALT
+  - LSHFT
+  - LEFT GUI
   - ''
-  - ''
-  - ''
-  - ''
-  - INS
-  - HOME
-  - PG DN
-  - PG UP
-  - END
+  - ← Scroll
+  - ↓ Scroll
+  - ↑ Scroll
+  - → Scroll
   - {t: Esc, h: Ctrl}
   - ''
   - ''
