@@ -208,7 +208,7 @@
             // Left hand: home row mods (transparent for hold layer)
 
             bindings = <
-                  &mkp MCLK     &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none    &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
+                  &mkp MCLK     &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none    &msc MOVE_X(20)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(20)  &kp END
                   &kp LGUI      &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none    &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
 &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LSHFT       &kp LEFT_GUI    &none            &none    &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &kp BSPC  &kp SPACE
                                                 &kp RET         &none            &none    &none            &none           &hyper
