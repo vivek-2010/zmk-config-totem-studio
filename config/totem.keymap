@@ -228,20 +228,20 @@
             //        >;
 
             bindings = <
-       &none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACE  &kp N7        &kp N8        &kp N9         &kp RIGHT_BRACE
-       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp MINUS       &kp NUMBER_4  &kp N5        &kp NUMBER_6   &kp EQUAL
-&none  &none             &none         &none           &kp RET       &kp GRAVE           &kp NUMBER_1    &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH  &none            &kp DOT
-                                       &kp N0          &kp MINUS     &kp BACKSPACE       &kp SLASH       &kp N0        &none
+       &none             &none         &none           &kp COMMA     &kp PERIOD          &kp LEFT_BRACKET  &kp N7        &kp N8        &kp N9         &kp RIGHT_BRACKET
+       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI  &kp SINGLE_QUOTE    &kp MINUS         &kp NUMBER_4  &kp N5        &kp NUMBER_6   &kp EQUAL
+&none  &none             &none         &none           &kp RET       &kp GRAVE           &kp NUMBER_1      &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH  &none              &kp DOT
+                                       &kp N0          &kp MINUS     &kp BACKSPACE       &kp SLASH         &kp N0        &none
             >;
         };
 
         sym_layer {
             display-name = "NUM";
             bindings = <
-       &none             &none         &none           &kp LS(COMMA)  &kp LS(PERIOD)          &kp LS(LEFT_BRACE)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp LS(RIGHT_BRACE)
-       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI   &kp LS(SINGLE_QUOTE)    &kp LS(MINUS)       &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)   &kp LS(EQUAL)
-&none  &none             &none         &none           &kp RET        &kp LS(GRAVE)           &kp LS(NUMBER_1)    &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(BACKSLASH)  &none                &kp DOT
-                                       &kp N0          &kp MINUS      &kp BACKSPACE           &kp LS(SLASH)       &kp LS(N0)        &none
+       &none             &none         &none           &kp LS(COMMA)  &kp LS(PERIOD)          &kp LS(LEFT_BRACKET)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp LS(RIGHT_BRACKET)
+       &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_GUI   &kp LS(SINGLE_QUOTE)    &kp LS(MINUS)         &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)   &kp LS(EQUAL)
+&none  &none             &none         &none           &kp RET        &kp LS(GRAVE)           &kp LS(NUMBER_1)      &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(BACKSLASH)  &none                  &kp DOT
+                                       &kp N0          &kp MINUS      &kp BACKSPACE           &kp LS(SLASH)         &kp LS(N0)        &none
             >;
         };
 
