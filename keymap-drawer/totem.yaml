@@ -64,20 +64,20 @@ layers:
   - LEFT CONTROL
   - LEFT ALT
   - LSHFT
-  - LEFT GUI
-  - ''
+  - LEFT GU
   - ← Scroll
   - ↓ Scroll
   - ↑ Scroll
   - → Scroll
-  - {t: Esc, h: Ctrl}
-  - ''
-  - ''
+  - '&mt LCTRL'
   - ''
   - RET
-  - {t: BSPC, type: held}
+  - BSPC
   - DEL
   - Hyper
+  - {type: held}
+  - ''
+  - ''
   NUM:
   - LBKT
   - '7'
