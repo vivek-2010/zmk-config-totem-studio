@@ -188,10 +188,10 @@
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛                           ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-       &kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD         &kp P            &kp Y          &kp F           &kp G            &kp C              &kp R       &kp L
-       &mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E   &mt LEFT_GUI U   &kp I          &kp D           &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
-&none  &kp SEMICOLON       &kp Q       &kp J              &kp K            &kp X          &kp B           &kp M            &kp W              &kp V       &kp Z                &none
-                                       &lt NAV BACKSPACE  &lt MOUSE SPACE  &lt SYM RET    &lt NUM DELETE  &lt FUN TAB      &kp ESCAPE
+            &kp SINGLE_QUOTE    &kp COMMA   &kp PERIOD        &kp P           &kp Y        &kp F         &kp G            &kp C              &kp R       &kp L
+            &mt LEFT_CONTROL A  &mt LALT O  &mt LEFT_SHIFT E  &mt LEFT_GUI U  &kp I        &kp D         &mt RIGHT_GUI H  &mt RIGHT_SHIFT T  &mt RALT N  &mt RIGHT_CONTROL S
+&kp ESCAPE  &kp SEMICOLON       &kp Q       &kp J             &kp K           &kp X        &kp B         &kp M            &kp W              &kp V       &kp Z                &kp ENTER
+                                            &lt 2 BACKSPACE   &lt 4 SPACE     &lt 3 RET    &lt 5 DELETE  &lt 1 TAB        &kp ESCAPE
             >;
         };
 
@@ -204,9 +204,9 @@
             // Left hand: home row mods (transparent for hold layer)
 
             bindings = <
-       &none     &none     &none      &none      &none      &kp LG(LS(Z))  &kp LG(V)  &kp LG(C)  &kp LG(X)  &kp LG(Z)
-       &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT  &none      &kp LEFT       &kp DOWN   &kp UP     &kp RIGHT  &kp CAPS
-&none  &none     &none     &none      &none      &kp INS    &kp HOME       &kp PG_DN  &kp PG_UP  &kp END    &mt LCTRL ESC  &none
+       &none     &none     &none      &none      &none      &kp LG(LS(Z))  &kp LG(V)  &kp UP_ARROW  &kp LG(X)  &kp LG(Z)
+       &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT  &none      &kp LEFT       &kp LEFT   &kp DOWN      &kp RIGHT  &kp CAPS
+&none  &none     &none     &none      &none      &kp INS    &kp HOME       &kp PG_DN  &kp PG_UP     &kp END    &mt LCTRL ESC  &none
                            &none      &none      &kp RET    &kp BSPC       &kp DEL    &hyper
             >;
         };
