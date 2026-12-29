@@ -203,19 +203,6 @@
 
         // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
-        //nav_layer {
-          //  display-name = "NAV";
-
-            // Right hand: vim arrows (HJKL), clipboard, nav
-            // Left hand: home row mods (transparent for hold layer)
-
-            //bindings = <
-       //&mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
-       //&kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
-//&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GUI     &none      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL ESC  &none
-  //                                       &none           &none            &kp RET    &kp BSPC         &kp DEL         &hyper
-    //        >;
-        //};
         nav_layer {
             display-name = "NAV";
 
@@ -225,11 +212,24 @@
             bindings = <
        &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
        &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
-&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GU      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL &none &kp RET
-                                         &kp BSPC         &kp DEL         &hyper &none &none &none
-            >;
+&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GUI     &none      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL ESC  &none
+                                       &none           &none            &kp RET    &kp BSPC         &kp DEL         &hyper
+          >;
         };
-
+        //nav_layer {
+        //    display-name = "NAV";
+//
+            // Right hand: vim arrows (HJKL), clipboard, nav
+            // Left hand: home row mods (transparent for hold layer)
+//
+     //       bindings = <
+//       &mkp MCLK         &mkp MB2        &mmv MOVE_UP    &mkp LCLK        &none      &msc MOVE_X(10)  &kp PAGE_DOWN   &kp UP_ARROW  &msc MOVE_Y(10)  &kp END
+//       &kp LGUI          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none      &kp LEFT         &kp LEFT        &kp DOWN      &kp RIGHT        &kp CAPS
+//&none  &kp LEFT_CONTROL  &kp LEFT_ALT    &kp LSHFT       &kp LEFT_GU      &msc SCRL_LEFT   &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &mt LCTRL &none &kp RET
+ //                                        &kp BSPC         &kp DEL         &hyper &none &none &none
+ //           >;
+ //       };
+//
         // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
         num_layer {
