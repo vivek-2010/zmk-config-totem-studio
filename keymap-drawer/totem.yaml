@@ -84,11 +84,11 @@ layers:
   - ''
   - Sft+COMMA
   - Sft+PERIOD
-  - Sft+LEFT BRACE
+  - Sft+LEFT BRACKET
   - Sft+7
   - Sft+8
   - Sft+9
-  - Sft+RIGHT BRACE
+  - Sft+RIGHT BRACKET
   - LEFT CONTROL
   - LEFT ALT
   - LEFT SHIFT
