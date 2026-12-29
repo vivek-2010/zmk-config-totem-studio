@@ -33,7 +33,7 @@ layers:
   - Z
   - ''
   - {t: BACKSPACE, h: NUM}
-  - {t: SPACE, h: SYM}
+  - {t: SPACE, h: NUM}
   - {t: RET, h: MEDIA}
   - {t: DELETE, h: FUN}
   - {t: TAB, h: NAV}
@@ -82,39 +82,39 @@ layers:
   - ''
   - ''
   - ''
-  - COMMA
-  - PERIOD
-  - LEFT BRACE
-  - '7'
-  - '8'
-  - '9'
-  - RIGHT BRACE
+  - Sft+COMMA
+  - Sft+PERIOD
+  - Sft+LEFT BRACE
+  - Sft+7
+  - Sft+8
+  - Sft+9
+  - Sft+RIGHT BRACE
   - LEFT CONTROL
   - LEFT ALT
   - LEFT SHIFT
   - LEFT GUI
-  - SINGLE QUOTE
-  - UNDER
-  - '4'
-  - '5'
-  - '6'
-  - EQUAL
+  - Sft+SINGLE QUOTE
+  - Sft+MINUS
+  - Sft+4
+  - Sft+5
+  - Sft+6
+  - Sft+EQUAL
   - ''
   - ''
   - ''
   - ''
   - RET
-  - GRAVE
-  - '1'
-  - '2'
-  - '3'
-  - BACKSLASH
+  - Sft+GRAVE
+  - Sft+1
+  - Sft+2
+  - Sft+3
+  - Sft+BACKSLASH
   - ''
   - {t: DOT, type: held}
-  - '0'
+  - {t: '0', type: held}
   - MINUS
   - BACKSPACE
-  - SLASH
+  - Sft+SLASH
   - '0'
   - ''
   MEDIA:
@@ -155,45 +155,6 @@ layers:
   - STOP
   - PP
   - MUTE
-  - Hyper
-  SYM:
-  - LBRC
-  - AMPS
-  - ASTRK
-  - LPAR
-  - RBRC
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - COLON
-  - DLLR
-  - PRCNT
-  - CARET
-  - PLUS
-  - ''
-  - RSHFT
-  - RCTRL
-  - RALT
-  - RGUI
-  - TILDE
-  - EXCL
-  - AT
-  - HASH
-  - PIPE
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: Esc, h: Ctrl}
-  - LPAR
-  - {t: RPAR, type: held}
-  - UNDER
-  - ''
-  - ''
-  - ''
   - Hyper
   FUN:
   - F12
